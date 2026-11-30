@@ -1,1 +1,1 @@
-estenhl/pyment-preprocess-and-predict:1.0.0
+marcocastellaro/aschoplex:latest

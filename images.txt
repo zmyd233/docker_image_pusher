@@ -1,1 +1,7 @@
+# 查看当前Docker磁盘占用，确认可回收空间
+docker system df
+
+# 深度清理：删除所有未使用的镜像、容器、网络和构建缓存
+docker system prune -a -f
+
 marcocastellaro/aschoplex:latest
